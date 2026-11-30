@@ -16,9 +16,9 @@ I take AI-native products from business case, PRD, and technical architecture al
 - **Stack:** `React 19` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `Firebase` · `Gemini Live API` · `pdfjs-dist` · `jsPDF`
 
 ### 🎯 Fair & Square *(formerly Precision Match · Private)*
-**AI resume tailoring & live voice interview coach (`fairandsquare.ai`)**
-- **What it does:** Helps job seekers tailor resumes to specific job descriptions with line-by-line user accept/reject control, export watermark-free ATS-safe PDFs/DOCX, track applications, and practice live voice mock interviews with **Aadhya** (AI interview coach).
-- **Stack:** `React 19` · `TypeScript` · `Express` · `Firebase Auth & Firestore` · `Gemini Live WebSockets` · `Stripe` · `Resend` · `Electron`
+**AI voice interview coach, living portfolio & ATS resume tailoring (`fairandsquare.ai`)**
+- **What it does:** Combines live voice mock interviews with **Aadhya** (AI interview coach), living shareable portfolio pages (`/p/<handle>`) with grounded recruiter Q&A in the candidate's own words, confirmed impact charts, and animated reels, plus job-specific resume tailoring with line-by-line accept/reject control, 6-platform ATS X-Ray scoring, and watermark-free PDF/DOCX exports.
+- **Stack:** `React 19` · `TypeScript` · `Three.js` · `Express` · `Firebase Auth & Firestore` · `Gemini Live WebSockets` · `Stripe` · `Resend` · `Electron`
 
 ### 🦛 Bubba · *Animasio* *(Private)*
 **Living 3D & transparent-video desktop focus companion (`animasio.com`)**
