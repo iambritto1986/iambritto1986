@@ -22,7 +22,7 @@ I take AI-native products from business case, PRD, and technical architecture al
 
 ### 🦛 Bubba · *Animasio* *(Private)*
 **Living 3D & transparent-video desktop focus companion (`animasio.com`)**
-- **What it does:** A frameless, always-on-top Windows desktop companion (*Oliver*, *Aria*, and *Bubba*) that sits on the taskbar during Pomodoro focus sessions, listens via on-device wake-word detection, adapts across transparent VP9 video and 3D character states, holds cost-guarded ElevenLabs voice conversations, and runs Gemini-powered break quizzes.
+- **What it does:** A frameless, always-on-top Windows desktop companion (*Oliver*, *Aria*, and *Bubba*) that sits on the taskbar during Pomodoro focus sessions, listens via on-device wake-word detection, adapts across transparent VP9 video and multi-outfit 3D GLB character states (*Aria* casual, evening, party & run), holds cost-guarded ElevenLabs voice conversations, and runs Gemini-powered break quizzes.
 - **Stack:** `Tauri 2 (Rust)` · `React 19` · `TypeScript` · `Three.js / R3F` · `Vosk` · `ElevenLabs` · `Gemini` · `Express 5` · `PostgreSQL` · `Clerk`
 
 ### 🧠 Apex OS — Organizational Intelligence Platform *(Private)*
@@ -44,6 +44,11 @@ I take AI-native products from business case, PRD, and technical architecture al
 **Serene mobile-first Christian faith, Bible, prayer, wellness & community sanctuary for iOS, Android & Web**
 - **What it does:** Brings together Warm Ivory / Dark Evergreen adaptive themes across a 5-tab sanctuary (**Today** · **Samson** · **Bible** · **Community** · **You**): nature-backed daily **WEB** Scripture blessings (read by a gentle woman's voice via **Gemini Neural TTS**) with 6 emotional check-ins, calm 4-4-6 **Meditate / Reflect** guides, private **Journals** and 7-day **Reading Plans**, a Bible reader (**Ivory / Sepia / Evening** themes, `S/M/L/XL` typography, persistent highlights & study notes, chapter audio), **Samson** (a non-scrollable Deep Forest voice speaking sanctuary featuring a **Three.js 3D ferrofluid orb** with an illuminated **Gold Cross** inside, hands-free conversation turn-taking, pushed floating Scripture overlays, calmer compassionate **Gemini 3.8 Neural TTS**, and deletable prayer memory), and a **Community** area (**For You**, chronological **Following**, **Christian Groups**, privacy-default **Prayers**, Report/Mute/Block safety controls, and the **Three.js 3D Community Atlas**; posting and direct messages are switched off in the App Store 1.0 build). AI is opt-in, and release builds route AI through a **Node.js (Render)** proxy with client- and server-side crisis (988) handling.
 - **Stack:** `React Native` · `Expo SDK 58` · `TypeScript` · `Fraunces & DM Sans` · `Three.js` · `us-atlas` · `react-native-svg` · `expo-haptics` · `expo-audio` · `expo-image-picker` · `expo-notifications` · `ElevenLabs` · `AsyncStorage` · `Gemini API` · `Render`
+
+### 📈 Line of Sight (LOS) *(Private)*
+**Executive KPI & workstream governance command center**
+- **What it does:** Consolidates daily and monthly KPIs across Operations, Financial, Marketing, and Member workstreams into an executive target-gap dashboard (`7D`, `MTD`, `30D`, `QTD`, `YTD`, `12M`) with scoped workstream-lead CSV/attachment submission portals, overdue tracking, zero-install local PowerShell serving, and an Azure Static Web Apps + Functions + Blob Storage production backend.
+- **Stack:** `JavaScript` · `HTML/CSS` · `Azure Static Web Apps` · `Azure Functions` · `Azure Blob Storage` · `Microsoft Entra ID` · `PowerShell`
 
 ---
 
