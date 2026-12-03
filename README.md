@@ -58,7 +58,6 @@ I take AI-native products from business case, PRD, and technical architecture al
 | Repository | Description | Primary Stack | Updated |
 | :--- | :--- | :--- | :--- |
 | [migration](https://github.com/iambritto1986/migration) | — | PowerShell | 2026-12-02 |
-| [Singularity](https://github.com/iambritto1986/Singularity) | — | — | 2026-11-26 |
 | [Claims_Coda](https://github.com/iambritto1986/Claims_Coda) | — | TypeScript | 2026-09-12 |
 | [Agentic_Crew](https://github.com/iambritto1986/Agentic_Crew) | Agentic AI | — | 2025-07-19 |
 <!-- AUTO-REPOS:END -->
